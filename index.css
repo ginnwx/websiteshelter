@@ -1,0 +1,133 @@
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+} */
+
+/* General Reset */
+/* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+
+/*
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding: 20px 50px;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-size: 30px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: gray;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: url('./images/paws.png') no-repeat;
+  background-position: center center; 
+  background-size: cover; 
+  height: 100vh; 
+  position: relative;
+}
+
+.content {
+  max-width: 50%;
+}
+
+.content h1 {
+  font-size: 55px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.content p {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.explore-btn {
+  padding: 12px 25px;
+  font-size: 25px;
+  color: #fff;
+  background-color: #007BFF;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.explore-btn:hover {
+  background-color: #0056b3;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2, h5 {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  position: absolute;
+  bottom: 150px;
+  width: 100%;
+  text-align: center;
+}
+
+.stat-item h2 {
+  font-size: 40px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.stat-item h5 {
+  font-size: 20px;
+  color: #666;
+}
+
+.titlepets h1 h2 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.titlepets p {
+  font-size: 25px;
+}
+*/
